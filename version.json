@@ -1,12 +1,12 @@
 {
-  "latest_version": "1.0.8.1",
+  "latest_version": "1.0.8.2",
   "release_date": "30/11/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.8.1/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.8.2/LabVids-Setup.exe",
   "changelog": [
-    "Sửa lỗi Muse Image AI bị treo ở 94%: tự động bắt ảnh preview và click mở lightbox để tải ảnh gốc 2K thực (2048x1152) trong ~20 giây",
-    "Nâng cấp Tab Workflow chạy thật 100% (gỡ hoàn toàn fallback chạy ảo), thêm Node Merge Video FFmpeg thật và bộ chạy DAG đúng thứ tự phụ thuộc",
-    "Hỗ trợ gán ảnh tham chiếu riêng cho từng dòng Prompt ([ref:ten_file.png] / [ref:1] / [ref:none]) & hiển thị badge ảnh ngay trên bảng Queue",
-    "Đồng bộ tức thì Credit Muse AI sau mỗi phiên tạo video/ảnh và ở nền; khắc phục triệt để lỗi idle_without_video giờ cao điểm",
-    "Sửa triệt để viền trắng ở badge Queue, Cookie #1..#10 và thẻ cảnh báo Cookie (Dark & Light mode) & lỗi kéo thả dính chuột trên Canvas Workflow"
+    "Thêm nút đỏ Dừng ngay cho mọi Node đang chạy (Ảnh, Video, Text, Tách Frame, Ghép Video) cả ở thanh dưới lẫn ngay trên thẻ Node và nút trên cùng, kèm hủy thật tiến trình Playwright/FFmpeg ở backend",
+    "Sửa lỗi Muse Image AI bị treo ở 94%: tự động click mở lightbox lấy ảnh gốc 2K thực (2048x1152) trong ~20 giây",
+    "Nâng cấp Tab Workflow chạy thật 100%, thêm Node Merge Video FFmpeg thật và bộ chạy DAG đúng thứ tự phụ thuộc",
+    "Hỗ trợ gán ảnh tham chiếu riêng cho từng dòng Prompt ([ref:...]) & hiển thị badge ảnh ngay trên bảng Queue",
+    "Sửa triệt để viền trắng ở badge Queue/Cookie, chống cache CSS WebView2 và sửa lỗi kéo thả dính chuột trên Canvas Workflow"
   ]
 }
