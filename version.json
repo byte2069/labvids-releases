@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.9.5",
+  "latest_version": "1.0.9.6",
   "release_date": "01/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.9.5/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.9.6/LabVids-Setup.exe",
   "changelog": [
-    "v1.0.9.5: Sua loi khong mo lai duoc cua so LabVids khi co tien trinh o khay he thong / desktop khac (doi chieu dung Windows Desktop, AllowSetForegroundWindow, xac nhan cua so thuc su hien thi truoc khi dong lan mo trung, bo ShowInTaskbar gay huy HWND WebView2, loai bo handler dong cua so bi trung); giu nguyen chay ngam API + Proxy US va tu dong ket noi Proxy khi khoi dong."
+    "v1.0.9.6: Sua triet de loi bam Dung (Stop) roi khong bam Tao video lai duoc (tach vong lap dong bo credit nen sang app['bg_tasks'] khoi app['supervisors'], them timeout bao ve batch_lock va AbortController tren nut Dung); dong bo locale en-US va mui gio America/Los_Angeles cho Playwright khi bat Proxy."
   ]
 }
