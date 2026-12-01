@@ -1,11 +1,8 @@
 {
-  "latest_version": "1.0.9.4",
+  "latest_version": "1.0.9.5",
   "release_date": "01/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.9.4/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.0.9.5/LabVids-Setup.exe",
   "changelog": [
-    "Thêm chế độ Chạy ngầm API & giữ Proxy dưới khay hệ thống (System Tray) khi đóng cửa sổ + hỗ trợ chạy không giao diện LabVids.exe --headless cho tác vụ tạo video qua API",
-    "Tự động kết nối & kiểm tra lại Proxy US ngay khi tắt/bật lại ứng dụng, tự động bật công tắc Proxy khi dán chuỗi bằng Ctrl+V hoặc Test Proxy thành công",
-    "Nâng cấp Muse Geo-Block Guard: nhận diện thêm lỗi country/region & unavailability denial, dừng ngay không retry vòng lặp và gắn nhãn 'Muse chặn vùng (cần đổi IP/Proxy US)' lên thẻ Cookie",
-    "Thêm Cài đặt AI Nội bộ (Phim AI) cho phép tải thủ công từng gói giọng đọc & model AI sang mọi ổ đĩa (chặn lọt cache vào ổ C:)"
+    "v1.0.9.5: Sua loi khong mo lai duoc cua so LabVids khi co tien trinh o khay he thong / desktop khac (doi chieu dung Windows Desktop, AllowSetForegroundWindow, xac nhan cua so thuc su hien thi truoc khi dong lan mo trung, bo ShowInTaskbar gay huy HWND WebView2, loai bo handler dong cua so bi trung); giu nguyen chay ngam API + Proxy US va tu dong ket noi Proxy khi khoi dong."
   ]
 }
