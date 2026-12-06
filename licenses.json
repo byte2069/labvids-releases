@@ -131,7 +131,55 @@
       "password_hash": "12ff551d0e1bf17303b9076cffc4bdf63d4e2c6f34acd212fe3464f36ef817ed",
       "created_at": "22/11/2026 03:38",
       "updated_at": "22/11/2026 03:38"
+    },
+    "ngan.seo178.gm@gmail.com": {
+      "notes": "Đăng nhập Google (Trial 30 ngày)",
+      "expires_at": "2026-12-23",
+      "status": "active",
+      "display_name": "dang ngan",
+      "updated_at": "23/11/2026 14:54",
+      "created_at": "23/11/2026 14:54",
+      "email": "ngan.seo178.gm@gmail.com",
+      "plan": "Trial",
+      "duration_type": "date",
+      "password_hash": ""
+    },
+    "thienbinhmanh@gmail.com": {
+      "duration_type": "date",
+      "created_at": "01/12/2026 15:38",
+      "status": "active",
+      "plan": "Trial",
+      "display_name": "Tat Manh",
+      "email": "thienbinhmanh@gmail.com",
+      "password_hash": "",
+      "notes": "Đăng nhập Google (Trial 30 ngày)",
+      "expires_at": "2026-12-31",
+      "updated_at": "01/12/2026 15:38"
+    },
+    "xuanhuy1199@gmail.com": {
+      "updated_at": "03/12/2026 14:28",
+      "display_name": "Xuan Huy",
+      "plan": "Trial",
+      "password_hash": "ed7274667d5afa45d99acfef93f7b226f4f0c0da31e99eeafe1596092d4c71f2",
+      "notes": "Đăng ký mới (Trial 30 ngày)",
+      "expires_at": "2027-01-02",
+      "duration_type": "date",
+      "created_at": "03/12/2026 14:28",
+      "status": "active",
+      "email": "xuanhuy1199@gmail.com"
+    },
+    "anhtuannd1208@gmail.com": {
+      "email": "anhtuannd1208@gmail.com",
+      "display_name": "anhtuan",
+      "plan": "Pro",
+      "expires_at": "",
+      "duration_type": "lifetime",
+      "status": "active",
+      "notes": "Đăng ký mới (Trial 30 ngày)",
+      "password_hash": "65afd9557084de5778d2fac74801887d36c2be9ea2b7c06cb7ed8e007fe101e4",
+      "created_at": "06/12/2026 13:07",
+      "updated_at": "06/12/2026 13:15"
     }
   },
-  "updated_at": "22/11/2026 03:38"
+  "updated_at": "06/12/2026 13:15"
 }
