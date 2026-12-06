@@ -157,16 +157,16 @@
       "updated_at": "06/12/2026 13:16"
     },
     "xuanhuy1199@gmail.com": {
-      "updated_at": "03/12/2026 14:28",
+      "email": "xuanhuy1199@gmail.com",
       "display_name": "Xuan Huy",
-      "plan": "Trial",
-      "password_hash": "ed7274667d5afa45d99acfef93f7b226f4f0c0da31e99eeafe1596092d4c71f2",
-      "notes": "Đăng ký mới (Trial 30 ngày)",
-      "expires_at": "2027-01-02",
-      "duration_type": "date",
-      "created_at": "03/12/2026 14:28",
+      "plan": "Pro",
+      "expires_at": "",
+      "duration_type": "lifetime",
       "status": "active",
-      "email": "xuanhuy1199@gmail.com"
+      "notes": "Đăng ký mới (Trial 30 ngày)",
+      "password_hash": "ed7274667d5afa45d99acfef93f7b226f4f0c0da31e99eeafe1596092d4c71f2",
+      "created_at": "03/12/2026 14:28",
+      "updated_at": "06/12/2026 13:16"
     },
     "anhtuannd1208@gmail.com": {
       "email": "anhtuannd1208@gmail.com",
