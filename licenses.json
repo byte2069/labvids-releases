@@ -145,16 +145,16 @@
       "updated_at": "06/12/2026 13:16"
     },
     "thienbinhmanh@gmail.com": {
-      "duration_type": "date",
-      "created_at": "01/12/2026 15:38",
-      "status": "active",
-      "plan": "Trial",
-      "display_name": "Tat Manh",
       "email": "thienbinhmanh@gmail.com",
-      "password_hash": "",
+      "display_name": "Tat Manh",
+      "plan": "Pro",
+      "expires_at": "",
+      "duration_type": "lifetime",
+      "status": "active",
       "notes": "Đăng nhập Google (Trial 30 ngày)",
-      "expires_at": "2026-12-31",
-      "updated_at": "01/12/2026 15:38"
+      "password_hash": "",
+      "created_at": "01/12/2026 15:38",
+      "updated_at": "06/12/2026 13:16"
     },
     "xuanhuy1199@gmail.com": {
       "updated_at": "03/12/2026 14:28",
