@@ -133,16 +133,16 @@
       "updated_at": "22/11/2026 03:38"
     },
     "ngan.seo178.gm@gmail.com": {
-      "notes": "Đăng nhập Google (Trial 30 ngày)",
-      "expires_at": "2026-12-23",
-      "status": "active",
-      "display_name": "dang ngan",
-      "updated_at": "23/11/2026 14:54",
-      "created_at": "23/11/2026 14:54",
       "email": "ngan.seo178.gm@gmail.com",
-      "plan": "Trial",
-      "duration_type": "date",
-      "password_hash": ""
+      "display_name": "dang ngan",
+      "plan": "Pro",
+      "expires_at": "",
+      "duration_type": "lifetime",
+      "status": "active",
+      "notes": "Đăng nhập Google (Trial 30 ngày)",
+      "password_hash": "",
+      "created_at": "23/11/2026 14:54",
+      "updated_at": "06/12/2026 13:16"
     },
     "thienbinhmanh@gmail.com": {
       "duration_type": "date",
@@ -181,5 +181,5 @@
       "updated_at": "06/12/2026 13:15"
     }
   },
-  "updated_at": "06/12/2026 13:15"
+  "updated_at": "06/12/2026 13:16"
 }
