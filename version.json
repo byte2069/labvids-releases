@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.1.0",
+  "latest_version": "1.1.1",
   "release_date": "11/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.0/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.1/LabVids-Setup.exe",
   "changelog": [
-    "Tăng tốc thêm Cookie Muse.ai từ ~30 giây xuống ~1 giây: bỏ vòng lặp chờ đánh thức VM đồng bộ khi Add, chuyển đánh thức VM và đọc Credit chạy ngầm dưới nền",
-    "Hỗ trợ dán hàng loạt nhiều Cookie Muse.ai cùng lúc (mỗi dòng 1 cookie) vào ô nhập để tự động xác thực song song nhiều luồng chỉ trong ~2-3 giây",
-    "Hỗ trợ nhấn phím Enter trong ô nhập Cookie Muse để thêm nhanh và chống bấm gửi trùng lặp"
+    "Sửa lỗi nghiêm trọng do Muse.ai đổi giao diện thẻ video sang cơ chế lazy-load (chỉ hiện ảnh poster .webp và chưa tải file MP4 cho đến khi click mở): tự động nhận diện và click mở thẻ video để trích xuất file MP4 10s thật",
+    "Ngăn lỗi tự ngắt sớm (idle_without_video) khi Muse.ai đang trong quá trình render video chậm hoặc đã xuất thẻ video chờ mở",
+    "Bổ sung nhận diện thông báo chạm giới hạn mới của Muse.ai (daily budget exhausted / video_daily_budget_exhausted 429) để bỏ qua Cookie ngay lập tức"
   ]
 }
