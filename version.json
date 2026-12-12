@@ -1,11 +1,10 @@
 {
-  "latest_version": "1.1.2",
+  "latest_version": "1.1.3",
   "release_date": "12/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.2/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.3/LabVids-Setup.exe",
   "changelog": [
-    "Tối ưu cuộn mượt 60fps cho danh sách nhiều Cookie Muse.ai (30–200+ cookie): thay 500 ký tự dấu chấm mỗi dòng bằng dải chấm CSS GPU, bật content-visibility: auto và cô lập render từng thẻ",
-    "Cập nhật thông minh đúng dòng thay đổi (in-place DOM patch) + tạm hoãn vẽ lại khi người dùng đang kéo thanh cuộn và giữ nguyên vị trí cuộn, không còn giật/nhảy scrollbar khi WebSocket đồng bộ ngầm",
-    "Ghim cố định thanh tiêu đề (kèm bộ đếm Sẵn sàng / Limit) và thanh nhập Add ở đáy khung danh sách để thêm Cookie mới ngay mà không cần cuộn xuống đáy",
-    "Sửa lỗi tự đếm ngược 30 giây cho các thẻ Limit và gom nhịp broadcast WebSocket khi đồng bộ Credit nền"
+    "Mở khóa cuộn mượt GPU Compositor trên toàn bộ ứng dụng WebView2: chuyển trình chặn Ctrl+Wheel của Workflow khỏi window sang riêng khung canvas Workflow",
+    "Bỏ content-visibility: auto gây khựng khi kéo thanh cuộn danh sách Cookie Muse và ép lớp GPU riêng cho vùng cuộn để kéo mượt ở 60–144fps",
+    "Nâng độ sáng và độ nét của dải dấu chấm ẩn Cookie Muse (màu trắng sáng #e2e8f0 dùng texture SVG cache GPU, đồng thời làm rõ chữ nút Kiểm tra Credit trên giao diện Sáng)"
   ]
 }
