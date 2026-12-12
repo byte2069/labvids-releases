@@ -1,10 +1,11 @@
 {
-  "latest_version": "1.1.1",
-  "release_date": "11/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.1/LabVids-Setup.exe",
+  "latest_version": "1.1.2",
+  "release_date": "12/12/2026",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.2/LabVids-Setup.exe",
   "changelog": [
-    "Sửa lỗi nghiêm trọng do Muse.ai đổi giao diện thẻ video sang cơ chế lazy-load (chỉ hiện ảnh poster .webp và chưa tải file MP4 cho đến khi click mở): tự động nhận diện và click mở thẻ video để trích xuất file MP4 10s thật",
-    "Ngăn lỗi tự ngắt sớm (idle_without_video) khi Muse.ai đang trong quá trình render video chậm hoặc đã xuất thẻ video chờ mở",
-    "Bổ sung nhận diện thông báo chạm giới hạn mới của Muse.ai (daily budget exhausted / video_daily_budget_exhausted 429) để bỏ qua Cookie ngay lập tức"
+    "Tối ưu cuộn mượt 60fps cho danh sách nhiều Cookie Muse.ai (30–200+ cookie): thay 500 ký tự dấu chấm mỗi dòng bằng dải chấm CSS GPU, bật content-visibility: auto và cô lập render từng thẻ",
+    "Cập nhật thông minh đúng dòng thay đổi (in-place DOM patch) + tạm hoãn vẽ lại khi người dùng đang kéo thanh cuộn và giữ nguyên vị trí cuộn, không còn giật/nhảy scrollbar khi WebSocket đồng bộ ngầm",
+    "Ghim cố định thanh tiêu đề (kèm bộ đếm Sẵn sàng / Limit) và thanh nhập Add ở đáy khung danh sách để thêm Cookie mới ngay mà không cần cuộn xuống đáy",
+    "Sửa lỗi tự đếm ngược 30 giây cho các thẻ Limit và gom nhịp broadcast WebSocket khi đồng bộ Credit nền"
   ]
 }
