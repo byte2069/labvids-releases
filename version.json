@@ -1,9 +1,9 @@
 {
-  "latest_version": "1.1.4",
-  "release_date": "16/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.4/LabVids-Setup.exe",
+  "latest_version": "1.1.5",
+  "release_date": "17/12/2026",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.5/LabVids-Setup.exe",
   "changelog": [
-    "Tự động nhận diện & bỏ qua tức thì giới hạn tạo video 7 ngày (Weekly Video Limit) của Muse.ai, hiển thị nhãn Limit 7d và mốc giờ mở lại",
-    "Nâng cấp giao diện & luồng cập nhật 1-click kiểu ChatGPT Desktop (khung nổi giữa màn hình Dark/Light, tiến độ liền mạch 0-100%, nút Cập nhật ngay trong Cài đặt → Phiên bản, cảnh báo bảo vệ khi đang chạy batch render)"
+    "Chia nhóm Cookie Muse gọn gàng (2 chế độ Tab nhóm & Thư mục thu gọn), hỗ trợ tạo/đổi tên/đổi màu/xóa nhóm an toàn, chọn nhiều để chuyển nhóm hàng loạt, thêm nhanh vào đúng nhóm, và công tắc Bật/Tắt từng nhóm trong LoadBalancer",
+    "Sửa triệt để tạo video Veo 3 trên Google Flow mới (tự mở trang /project nạp reCAPTCHA Enterprise, hết lỗi PUBLIC_ERROR_UNUSUAL_ACTIVITY, quét đủ authuser 0..9 nhận đúng tài khoản ULTRA nhiều credit nhất, thêm --disable-http2 chống treo qua proxy Squid)"
   ]
 }
