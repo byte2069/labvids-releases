@@ -1,10 +1,8 @@
 {
-  "latest_version": "1.1.5",
+  "latest_version": "1.1.6",
   "release_date": "17/12/2026",
-  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.5/LabVids-Setup.exe",
+  "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.6/LabVids-Setup.exe",
   "changelog": [
-    "Quản lý Cookie Muse theo nhóm (Tab + Thư mục, bật/tắt nhóm khi tạo video, chọn nhiều chuyển nhóm, tự gắn nhóm khi dán)",
-    "Sửa popup tạo nhóm nổi trên Cài đặt, giãn khoảng cách chấm màu và sửa viền nút Chọn nhiều",
-    "Cải thiện nhận diện tài khoản & tạo video Google Labs Flow (Veo 3)"
+    "v1.1.6"
   ]
 }
