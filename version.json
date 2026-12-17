@@ -3,7 +3,8 @@
   "release_date": "17/12/2026",
   "download_url": "https://github.com/byte2069/labvids-releases/releases/download/v1.1.5/LabVids-Setup.exe",
   "changelog": [
-    "Chia nhóm Cookie Muse gọn gàng (2 chế độ Tab nhóm & Thư mục thu gọn), hỗ trợ tạo/đổi tên/đổi màu/xóa nhóm an toàn, chọn nhiều để chuyển nhóm hàng loạt, thêm nhanh vào đúng nhóm, và công tắc Bật/Tắt từng nhóm trong LoadBalancer",
-    "Sửa triệt để tạo video Veo 3 trên Google Flow mới (tự mở trang /project nạp reCAPTCHA Enterprise, hết lỗi PUBLIC_ERROR_UNUSUAL_ACTIVITY, quét đủ authuser 0..9 nhận đúng tài khoản ULTRA nhiều credit nhất, thêm --disable-http2 chống treo qua proxy Squid)"
+    "Quản lý Cookie Muse theo nhóm (Tab + Thư mục, bật/tắt nhóm khi tạo video, chọn nhiều chuyển nhóm, tự gắn nhóm khi dán)",
+    "Sửa popup tạo nhóm nổi trên Cài đặt, giãn khoảng cách chấm màu và sửa viền nút Chọn nhiều",
+    "Cải thiện nhận diện tài khoản & tạo video Google Labs Flow (Veo 3)"
   ]
 }
