@@ -12,18 +12,6 @@
       "created_at": "23/10/2026 18:25",
       "updated_at": "23/10/2026 19:01"
     },
-    "byte.hd206@gmail.com": {
-      "email": "byte.hd206@gmail.com",
-      "display_name": "Cvh Gcf",
-      "plan": "Trial",
-      "expires_at": "2026-11-23",
-      "duration_type": "date",
-      "status": "active",
-      "notes": "",
-      "password_hash": "",
-      "created_at": "24/10/2026 10:48",
-      "updated_at": "24/10/2026 10:49"
-    },
     "vanphu12031997@gmail.com": {
       "email": "vanphu12031997@gmail.com",
       "display_name": "VP",
@@ -179,7 +167,31 @@
       "password_hash": "65afd9557084de5778d2fac74801887d36c2be9ea2b7c06cb7ed8e007fe101e4",
       "created_at": "06/12/2026 13:07",
       "updated_at": "06/12/2026 13:17"
+    },
+    "linhee.daily@gmail.com": {
+      "status": "active",
+      "created_at": "08/12/2026 15:01",
+      "password_hash": "",
+      "notes": "",
+      "expires_at": "",
+      "duration_type": "lifetime",
+      "plan": "Pro",
+      "display_name": "Nguyen Linhee",
+      "updated_at": "08/12/2026 15:01",
+      "email": "linhee.daily@gmail.com"
+    },
+    "byte.hd206@gmail.com": {
+      "email": "byte.hd206@gmail.com",
+      "display_name": "Cvh Gcf",
+      "plan": "Trial",
+      "expires_at": "2026-11-23",
+      "duration_type": "date",
+      "status": "active",
+      "notes": "",
+      "password_hash": "",
+      "created_at": "30/12/2026 10:16",
+      "updated_at": "30/12/2026 10:16"
     }
   },
-  "updated_at": "06/12/2026 13:17"
+  "updated_at": "30/12/2026 10:16"
 }
